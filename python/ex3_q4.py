@@ -1,0 +1,6 @@
+p = pile_vide()
+empiler(p, 3)
+empiler(p, 5)
+addition(p)
+empiler(p, 7)
+multiplication(p)
